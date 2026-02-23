@@ -1,0 +1,276 @@
+body{
+        background-color: #f6f5f5;
+}
+
+.rendezvous-form {
+    background-color: #ffffff;
+    padding: 50px 15px;
+    font-family: 'Nunito', sans-serif;
+    margin: 20px;
+    box-shadow: rgba(0, 0, 0, 0.09) 0px 3px 12px;
+}
+
+.rendezvous-form h2 {
+    text-align: center;
+    color: #19456B;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full-width {
+    flex: 1 1 100%;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #11698E;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #16C79A;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.cancel-btn {
+    padding: 10px 20px;
+    background-color: #ccc;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cancel-btn:hover {
+    background-color: #999;
+}
+
+.save-btn {
+    padding: 10px 20px;
+    background-color: #16C79A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.save-btn:hover {
+    background-color: #13a77d;
+}
+/* Mobile Responsive Styles for Rendezvous Form */
+
+/* Tablets and small laptops (768px - 1024px) */
+@media (max-width: 1024px) {
+    .rendezvous-form {
+        padding: 40px 20px;
+        margin: 15px;
+    }
+
+    .form-row {
+        gap: 15px;
+    }
+
+    .form-group {
+        min-width: 250px;
+    }
+}
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+    .rendezvous-form {
+        padding: 35px 20px;
+        margin: 15px 10px;
+    }
+
+    .rendezvous-form h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    .form-group {
+        min-width: 100%;
+    }
+
+    .form-group label {
+        font-size: 14px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 12px 15px;
+        font-size: 15px;
+    }
+
+    textarea {
+        min-height: 100px;
+    }
+
+    .form-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .cancel-btn,
+    .save-btn {
+        padding: 12px 30px;
+        font-size: 15px;
+        flex: 1;
+        min-width: 120px;
+    }
+}
+
+/* Mobile phones (480px and below) */
+@media (max-width: 480px) {
+    body {
+        background-color: #f6f5f5;
+    }
+
+    .rendezvous-form {
+        padding: 25px 15px;
+        margin: 10px 5px;
+        box-shadow: rgba(0, 0, 0, 0.06) 0px 2px 8px;
+    }
+
+    .rendezvous-form h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .form-row {
+        gap: 12px;
+        margin-bottom: 12px;
+    }
+
+    .form-group {
+        min-width: 100%;
+    }
+
+    .form-group label {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px 12px;
+        font-size: 14px;
+        border-radius: 6px;
+    }
+
+    textarea {
+        min-height: 90px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .cancel-btn,
+    .save-btn {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 14px;
+        border-radius: 6px;
+    }
+}
+
+/* Small mobile phones (360px and below) */
+@media (max-width: 360px) {
+    .rendezvous-form {
+        padding: 20px 12px;
+        margin: 8px 3px;
+    }
+
+    .rendezvous-form h2 {
+        font-size: 18px;
+        margin-bottom: 18px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 9px 10px;
+        font-size: 13px;
+    }
+
+    .cancel-btn,
+    .save-btn {
+        padding: 11px 18px;
+        font-size: 13px;
+    }
+}
+
+/* Landscape mode for mobile devices */
+@media (max-width: 768px) and (orientation: landscape) {
+    .rendezvous-form {
+        padding: 30px 20px;
+    }
+
+    .form-row {
+        flex-direction: row;
+    }
+
+    .form-group {
+        min-width: calc(50% - 10px);
+    }
+
+    .form-buttons {
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+
+    .cancel-btn,
+    .save-btn {
+        width: auto;
+        flex: 0;
+    }
+}
